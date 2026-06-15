@@ -1,0 +1,317 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarkari Result - Latest Jobs</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+}
+
+/* Header */
+header{
+    background:#8B0000;
+    color:#fff;
+    text-align:center;
+    padding:20px;
+}
+
+header h1{
+    font-size:42px;
+}
+
+header p{
+    margin-top:5px;
+}
+
+/* Navigation */
+nav{
+    background:#000;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+}
+
+nav ul li a{
+    display:block;
+    padding:15px 20px;
+    color:#fff;
+    text-decoration:none;
+}
+
+nav ul li a:hover{
+    background:#8B0000;
+}
+
+/* Scroller */
+.scroller{
+    background:yellow;
+    color:red;
+    padding:10px;
+    font-weight:bold;
+}
+
+/* Search */
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+.search-box input{
+    width:60%;
+    padding:10px;
+    border:1px solid #ccc;
+}
+
+.search-box button{
+    padding:10px 20px;
+    background:#8B0000;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
+
+/* Container */
+.container{
+    width:95%;
+    margin:auto;
+}
+
+/* Grid */
+.boxes{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:15px;
+}
+
+/* Box */
+.box{
+    background:#fff;
+    border:2px solid #8B0000;
+    padding:15px;
+}
+
+.box h2{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:10px;
+    margin:-15px -15px 15px;
+}
+
+.box ul{
+    padding-left:20px;
+}
+
+.box li{
+    margin:10px 0;
+}
+
+.box a{
+    color:blue;
+    text-decoration:none;
+}
+
+.box a:hover{
+    color:red;
+    text-decoration:underline;
+}
+
+.btn{
+    display:block;
+    text-align:center;
+    background:#8B0000;
+    color:#fff;
+    text-decoration:none;
+    padding:10px;
+    margin-top:15px;
+}
+
+.btn:hover{
+    background:#600000;
+}
+
+/* Footer */
+footer{
+    background:#8B0000;
+    color:white;
+    text-align:center;
+    padding:15px;
+    margin-top:20px;
+}
+
+/* Mobile */
+@media(max-width:768px){
+
+.search-box input{
+    width:90%;
+    margin-bottom:10px;
+}
+
+nav ul{
+    flex-direction:column;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>SARKARI RESULT</h1>
+<p>www.sarkariresult.com</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">Latest Jobs</a></li>
+<li><a href="#">Admit Card</a></li>
+<li><a href="#">Results</a></li>
+<li><a href="#">Answer Key</a></li>
+<li><a href="#">Syllabus</a></li>
+<li><a href="#">Contact Us</a></li>
+</ul>
+</nav>
+
+<div class="scroller">
+<marquee behavior="scroll" direction="left">
+🔥 SSC CGL Online Form 2025 | UP Police Recruitment 2025 |
+Railway Group D Vacancy | Bank PO Recruitment |
+UPSSSC PET Notification | Latest Government Jobs Updates
+🔥
+</marquee>
+</div>
+
+<div class="search-box">
+<input type="text" id="searchInput"
+placeholder="Search Jobs..."
+onkeyup="if(event.key==='Enter')searchJobs()">
+
+<button onclick="searchJobs()">Search</button>
+</div>
+
+<div class="container">
+
+<div class="boxes">
+
+<div class="box">
+<h2>Latest Jobs</h2>
+<ul id="jobList">
+<li><a href="https://ssc.nic.in" target="_blank">SSC CGL Online Form 2025</a></li>
+<li><a href="https://uppbpb.gov.in" target="_blank">UP Police Recruitment 2025</a></li>
+<li><a href="https://indianrailways.gov.in" target="_blank">Railway Group D Vacancy</a></li>
+<li><a href="https://ibps.in" target="_blank">Bank PO Recruitment</a></li>
+<li><a href="https://ssc.nic.in" target="_blank">SSC CHSL Recruitment</a></li>
+</ul>
+
+<a href="#" class="btn">View All Jobs</a>
+</div>
+
+<div class="box">
+<h2>Admit Card</h2>
+<ul>
+<li><a href="#">SSC GD Admit Card</a></li>
+<li><a href="#">UPSSSC PET Admit Card</a></li>
+<li><a href="#">Railway NTPC Admit Card</a></li>
+<li><a href="#">UP Police Admit Card</a></li>
+</ul>
+
+<a href="#" class="btn">View All Admit Cards</a>
+</div>
+
+<div class="box">
+<h2>Results</h2>
+<ul>
+<li><a href="#">SSC Result 2025</a></li>
+<li><a href="#">UP Board Result</a></li>
+<li><a href="#">Bank Clerk Result</a></li>
+<li><a href="#">Railway Result</a></li>
+</ul>
+
+<a href="#" class="btn">View All Results</a>
+</div>
+
+<div class="box">
+<h2>Answer Key</h2>
+<ul>
+<li><a href="#">SSC GD Answer Key</a></li>
+<li><a href="#">UP Police Answer Key</a></li>
+<li><a href="#">CTET Answer Key</a></li>
+</ul>
+
+<a href="#" class="btn">View All Answer Keys</a>
+</div>
+
+<div class="box">
+<h2>Syllabus</h2>
+<ul>
+<li><a href="#">SSC CGL Syllabus</a></li>
+<li><a href="#">UP Police Syllabus</a></li>
+<li><a href="#">Railway Syllabus</a></li>
+</ul>
+
+<a href="#" class="btn">View All Syllabus</a>
+</div>
+
+<div class="box">
+<h2>Important Links</h2>
+<ul>
+<li><a href="https://ssc.nic.in" target="_blank">SSC Official</a></li>
+<li><a href="https://upsc.gov.in" target="_blank">UPSC Official</a></li>
+<li><a href="https://ibps.in" target="_blank">IBPS Official</a></li>
+<li><a href="https://nta.ac.in" target="_blank">NTA Official</a></li>
+</ul>
+</div>
+
+</div>
+
+</div>
+
+<footer>
+© 2025 Sarkari Result Clone | All Rights Reserved
+</footer>
+
+<script>
+function searchJobs(){
+
+let input=document.getElementById("searchInput")
+.value.toLowerCase();
+
+let jobs=document.querySelectorAll("#jobList li");
+
+jobs.forEach(function(job){
+
+let text=job.textContent.toLowerCase();
+
+if(text.includes(input)){
+job.style.display="";
+}
+else{
+job.style.display="none";
+}
+
+});
+}
+</script>
+
+</body>
+</html>
+```
